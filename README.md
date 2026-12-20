@@ -1,16 +1,28 @@
-## Hi there 👋
+# Product Delivery | Engineering Enablement | AI & Automation
 
-<!--
-**AileenPacheco/AileenPacheco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My work focuses on AI-enabled product engineering, enterprise technology delivery and agentic AI application development.
 
-Here are some ideas to get you started:
+## Areas of Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Enterprise Consulting
+- Product Management
+- Solutions Architecture
+- Engineering
+- Product Operations & Reliability
+
+## Applied Initiatives
+
+- **AI-Enabled Product Engineering:** Educational content and engineering practices.
+- **Agentic AI Engineering:** Application development, experimentation and technical validation.
+- **OnFramework:** Product incubation and commercial application development.
+
+## Project Portfolio
+
+| Project | Status |
+|---|---|
+| Collective Adulthood Validator | In development |
+
+## Connect
+
+- Website: https://www.onframework.com/
+- LinkedIn: https://www.linkedin.com/in/aileen-pacheco/

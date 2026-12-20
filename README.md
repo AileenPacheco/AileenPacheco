@@ -14,7 +14,7 @@ My work focuses on AI-enabled product engineering, enterprise technology deliver
 
 - **AI-Enabled Product Engineering:** Educational content and engineering practices.
 - **Agentic AI Engineering:** Application development, experimentation and technical validation.
-- **OnFramework:** Product incubation and commercial application development.
+- **OnFramework:** Product incubation and application development.
 
 ## Project Portfolio
 

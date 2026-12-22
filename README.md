@@ -20,7 +20,7 @@ My work focuses on AI-enabled product engineering, enterprise technology deliver
 
 | Project | Status |
 |---|---|
-| Collective Adulthood Validator | In development |
+| Research Validator | In development |
 
 ## Connect
 

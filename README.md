@@ -18,13 +18,37 @@ My work focuses on AI-enabled product engineering, enterprise technology deliver
 
 ## Project Portfolio
 
-| Project | Description | Status |
-| --- | --- | --- |
-| Research Validation Utility | Research traceability, automated validation and quality assurance | Synthetic testing completed; pilot pending |
-| OnFramework Platform | AI-native platform for professional prompt systems, interactive utilities and intelligent applications | Preproduction qualification |
-| AI Solution Navigator | AI solution selection, architecture and implementation guidance | Architecture and requirements |
+| Project | Completed Milestones | Current Status | Next Milestone |
+| --- | --- | --- | --- |
+| Research Validation Utility | Python CLI, automated validation, CI pipeline and synthetic testing | Pilot readiness | Controlled pilot |
+| OnFramework Platform | Website prototype, development environment, CI pipeline and automated testing | Preproduction qualification | Platform selection |
+| AI Solution Navigator | Product concept and scope definition | Architecture and requirements | Architecture validation |
 
 Project source code remains private. Public documentation and selected technical artifacts will be released as development progresses.
+
+## Technical Competencies
+
+SQL | Python | Cloud Computing | CI/CD | AI Agents
+
+## Knowledge Sharing
+
+### AI-Enabled Product Engineering — 26-Week Series
+
+- Week 1: What Is Product Engineering?
+- Week 2: Team Ownership After Release
+- Week 3: The Five Disciplines of Product Engineering
+- Week 4: Engineering with AI
+
+**Progress:** 4 of 26 publications.
+
+## Engineering Practices
+
+- Requirements traceability
+- Automated testing and validation
+- Continuous integration
+- Environment qualification
+- AI agent governance
+- Human oversight and release controls
 
 ## Connect
 

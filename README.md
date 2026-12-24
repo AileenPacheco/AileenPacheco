@@ -18,9 +18,13 @@ My work focuses on AI-enabled product engineering, enterprise technology deliver
 
 ## Project Portfolio
 
-| Project | Status |
-|---|---|
-| Research Validator | In development |
+| Project | Description | Status |
+| --- | --- | --- |
+| Research Validation Utility | Research traceability, automated validation and quality assurance | Synthetic testing completed; pilot pending |
+| OnFramework Platform | AI-native platform for professional prompt systems, interactive utilities and intelligent applications | Preproduction qualification |
+| AI Solution Navigator | AI solution selection, architecture and implementation guidance | Architecture and requirements |
+
+Project source code remains private. Public documentation and selected technical artifacts will be released as development progresses.
 
 ## Connect
 
